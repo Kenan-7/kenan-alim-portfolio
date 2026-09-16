@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" role="img" aria-labelledby="title">
+  <title id="title">Kenan Alim</title>
+  <path d="M8 8h12v27L44 8h16L34 38l31 34H48L27 46l-7 7v19H8V8Z" fill="#f1efe9"/>
+  <path d="m43 72 20-64h14l21 64H84l-4-14H60l-4 14H43Zm21-27h12l-6-21-6 21Z" fill="#4285ff"/>
+  <text x="116" y="54" fill="#f1efe9" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="4">KENAN ALIM</text>
+</svg>
